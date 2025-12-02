@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mini Tradutor • Simples</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="branding">
+        <div class="logo">T</div>
+        <div>
+          <h1>Mini Tradutor</h1>
+          <p class="subtitle">Inspirado no Google Tradutor, leve e funcional</p>
+        </div>
+      </div>
+      <div class="controls">
+        <label class="select-wrap">
+          <span>De</span>
+          <select id="sourceLang" aria-label="Idioma de origem"></select>
+        </label>
+        <button id="swapBtn" class="icon-btn" title="Inverter idiomas" aria-label="Inverter idiomas">↔</button>
+        <label class="select-wrap">
+          <span>Para</span>
+          <select id="targetLang" aria-label="Idioma de destino"></select>
+        </label>
+        <button id="translateBtn" class="primary">Traduzir</button>
+      </div>
+    </header>
+
+    <main class="panes">
+      <section class="pane">
+        <textarea id="inputText" placeholder="Digite seu texto aqui" aria-label="Texto de origem" autofocus></textarea>
+        <div class="pane-footer">
+          <span id="status" class="status" role="status" aria-live="polite"></span>
+        </div>
+      </section>
+      <section class="pane">
+        <textarea id="outputText" placeholder="Tradução aparecerá aqui" aria-label="Texto traduzido" readonly></textarea>
+        <div class="pane-footer right">
+          <span class="powered">Powered by LibreTranslate</span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <small>HTML + CSS + JS puro • API LibreTranslate</small>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+  </html>
